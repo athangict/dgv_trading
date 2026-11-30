@@ -1,0 +1,17 @@
+.git
+.env
+**/.DS_Store
+*.sql
+data/*.sql
+remove
+*.code-workspace
+Vagrantfile
+docker-compose.yml
+vendor
+data/uploads
+public/upload
+public/uploads
+docker-compose.prod.yml
+docker/db-init.sh
+DEPLOYMENT.md
+docker-compose.dev.yml
